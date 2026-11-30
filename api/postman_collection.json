@@ -1,0 +1,130 @@
+{
+  "info": {
+    "name": "Papelaria API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Listar produtos",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/produto",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "produto"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Buscar produto por id",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/produto/1",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "produto",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Cadastrar produto",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/produto",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "produto"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Marca-texto amarelo\",\n  \"categoria\": \"Escrita\",\n  \"preco\": 4.9\n}"
+        }
+      }
+    },
+    {
+      "name": "Atualizar produto",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/produto/1",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "produto",
+            "1"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Caderno universitário 15 matérias\",\n  \"categoria\": \"Cadernos\",\n  \"preco\": 29.9\n}"
+        }
+      }
+    },
+    {
+      "name": "Remover produto",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/produto/1",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "produto",
+            "1"
+          ]
+        }
+      }
+    }
+  ]
+}
